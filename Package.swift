@@ -9,7 +9,7 @@ let package = Package(
         .executable(name: "vibevoiceCLI", targets: ["VibeVoiceCLI"])
     ],
     dependencies: [
-        .package(url: "https://github.com/ml-explore/mlx-swift", exact: "0.29.1"),
+        .package(url: "https://github.com/ml-explore/mlx-swift", from: "0.29.1"),
         .package(url: "https://github.com/huggingface/swift-transformers", .upToNextMinor(from: "1.1.0")),
         .package(url: "https://github.com/apple/swift-argument-parser", from: "1.3.0")
     ],
